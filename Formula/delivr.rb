@@ -5,21 +5,21 @@
 class Delivr < Formula
   desc "App Store screenshot generator and delivery tool"
   homepage "https://github.com/philipparndt/delivr"
-  version "0.2.6"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/philipparndt/delivr/releases/download/v0.2.6/delivr_darwin_x86_64.tar.gz"
-      sha256 "b0432950d3b5a4593e1a6fa10b0b53ab47a7501aa7b9db5bb3a9ad749abcabb3"
+      url "https://github.com/philipparndt/delivr/releases/download/v0.3.0/delivr_darwin_x86_64.tar.gz"
+      sha256 "9ebb4946e420cd7a0a671774b8b94c8a028576f6996c9b4095e2fa1632288758"
 
       define_method(:install) do
         bin.install "delivr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/philipparndt/delivr/releases/download/v0.2.6/delivr_darwin_arm64.tar.gz"
-      sha256 "2e8ce7f9eb30234647d2e0e711f1feff0b80f31bb1d58f4c821bba4369371e31"
+      url "https://github.com/philipparndt/delivr/releases/download/v0.3.0/delivr_darwin_arm64.tar.gz"
+      sha256 "ba03b7730fc312dc5ef677c108b7c4f1f34fabb8b6dbc0aa012fa6529443cbd3"
 
       define_method(:install) do
         bin.install "delivr"
@@ -29,15 +29,15 @@ class Delivr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/philipparndt/delivr/releases/download/v0.2.6/delivr_linux_x86_64.tar.gz"
-      sha256 "acc231113a508d42b4fe8b7e19c8b22792b2a2c65ffcb619eb200798350fc83e"
+      url "https://github.com/philipparndt/delivr/releases/download/v0.3.0/delivr_linux_x86_64.tar.gz"
+      sha256 "8c0abe4f8e60561a0b5f95c5f4922cdb636330b705925c077736be4d76a77a81"
       define_method(:install) do
         bin.install "delivr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/philipparndt/delivr/releases/download/v0.2.6/delivr_linux_arm64.tar.gz"
-      sha256 "4b4091e4805e5f0a3fa0590336d7eabe409a617a7f61a441d0cf2b65908da362"
+      url "https://github.com/philipparndt/delivr/releases/download/v0.3.0/delivr_linux_arm64.tar.gz"
+      sha256 "26fbada926ebeaefa94ea40e5218fc15896a1d847500c8fa5b67cbf10ba76cc2"
       define_method(:install) do
         bin.install "delivr"
       end
